@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Najla Amal &amp; Shajeer Mohd — Royal Nikkah Invitation</title>
+
+  <!-- Google Fonts: Amiri (Arabic Calligraphy), Cinzel (Royal Engraved Serif), Cormorant Garamond (Luxury Editorial Serif), Great Vibes (Flowing Script) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroonDeep: '#2B060D',
+            maroonImperial: '#4A0B17',
+            maroonVelvet: '#611020',
+            goldAntique: '#AA8222',
+            goldBrushed: '#D4AF37',
+            goldLuminous: '#F3DC96',
+            ivoryChampagne: '#FDF6E7'
+          },
+          fontFamily: {
+            arabic: ['"Amiri"', 'serif'],
+            cinzel: ['"Cinzel"', 'Georgia', 'serif'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            script: ['"Great Vibes"', 'cursive']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* =========================================================================
+       ROYAL VELVET BURGUNDY & BRUSHED GOLD FOIL DESIGN SYSTEM
+    ========================================================================= */
+    :root {
+      --maroon-deep: #2B060D;
+      --maroon-imperial: #4A0B17;
+      --maroon-velvet: #611020;
+      --gold-antique: #AA8222;
+      --gold-brushed: #D4AF37;
+      --gold-luminous: #F3DC96;
+      --ivory-champagne: #FDF6E7;
+    }
+
+    html, body {
+      background-color: var(--maroon-deep);
+      color: var(--ivory-champagne);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body.cover-locked {
+      overflow: hidden;
+      height: 100vh;
+    }
+
+    /* Rich Imperial Velvet Texture + Subtle Arabesque Trellis (Curved Ogee Pattern — No Stars) */
+    .royal-velvet-surface {
+      background-color: #2B060D;
+      background-image:
+        radial-gradient(ellipse at 50% 10%, rgba(97, 16, 32, 0.72) 0%, rgba(74, 11, 23, 0.88) 48%, rgba(43, 6, 13, 0.99) 100%),
+        url("data:image/svg+xml,%3Csvg width='80' height='120' viewBox='0 0 80 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-opacity='0.065' stroke-width='0.9'%3E%3Cpath d='M40 0 C40 30, 80 30, 80 60 C80 90, 40 90, 40 120 C40 90, 0 90, 0 60 C0 30, 40 30, 40 0 Z'/%3E%3Cpath d='M40 18 C40 38, 66 38, 66 60 C66 82, 40 82, 40 102 C40 82, 14 82, 14 60 C14 38, 40 38, 40 18 Z'/%3E%3Ccircle cx='40' cy='60' r='4'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Luminous Brushed Gold Foil Text Effect */
+    .gold-foil-text {
+      background: linear-gradient(
+        120deg,
+        #AA8222 0%,
+        #D4AF37 25%,
+        #F3DC96 50%,
+        #D4AF37 75%,
+        #AA8222 100%
+      );
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: subtleGoldSheen 6s ease-in-out infinite;
+      filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.45));
+    }
+
+    @keyframes subtleGoldSheen {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    /* Luxury Gold-Foil Embossed Stationery Card */
+    .velvet-stationery-card {
+      background: linear-gradient(180deg, rgba(74, 11, 23, 0.86) 0%, rgba(43, 6, 13, 0.96) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.6);
+      box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.68),
+        inset 0 0 28px rgba(212, 175, 55, 0.09);
+      position: relative;
+    }
+
+    .velvet-stationery-card::before {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border: 0.75px solid rgba(243, 220, 150, 0.32);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+
+    /* Pointed Moorish / Arabian Arch Frame */
+    .arabian-arch-frame {
+      border-radius: 9999px 9999px 22px 22px;
+    }
+
+    /* =========================================================================
+       1. ROYAL VELVET SILK-CURTAIN / FOLDING COVER OVERLAY
+    ========================================================================= */
+    #royal-cover-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      perspective: 1800px;
+      transform-style: preserve-3d;
+      transition: opacity 0.85s ease 1.25s, visibility 0.85s ease 1.25s;
+    }
+
+    #royal-cover-overlay.cover-opened {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .velvet-panel-leaf {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50.25%;
+      background:
+        radial-gradient(circle at 50% 45%, #611020 0%, #4A0B17 52%, #2B060D 100%);
+      transition: transform 1.65s cubic-bezier(0.65, 0.05, 0.25, 1);
+      backface-visibility: hidden;
+      overflow: hidden;
+    }
+
+    .velvet-leaf-left {
+      left: 0;
+      transform-origin: left center;
+      border-right: 1.5px solid rgba(212, 175, 55, 0.75);
+      box-shadow: inset -18px 0 40px rgba(0, 0, 0, 0.65);
+    }
+
+    .velvet-leaf-right {
+      right: 0;
+      transform-origin: right center;
+      border-left: 1.5px solid rgba(212, 175, 55, 0.75);
+      box-shadow: inset 18px 0 40px rgba(0, 0, 0, 0.65);
+    }
+
+    #royal-cover-overlay.cover-opened .velvet-leaf-left {
+      transform: rotateY(-102deg);
+    }
+
+    #royal-cover-overlay.cover-opened .velvet-leaf-right {
+      transform: rotateY(102deg);
+    }
+
+    /* Center Circular Monogram Crest Transition */
+    #monogram-stage {
+      position: relative;
+      z-index: 10;
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.55s ease 0.1s;
+    }
+
+    #royal-cover-overlay.cover-opened #monogram-stage {
+      transform: scale(1.18);
+      opacity: 0;
+    }
+
+    /* Soft Ambient Golden Halo Around Simple Circular NS Crest */
+    @keyframes ambientHaloBreath {
+      0%, 100% {
+        filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.75)) drop-shadow(0 0 14px rgba(212, 175, 55, 0.35));
+        transform: scale(1);
+      }
+      50% {
+        filter: drop-shadow(0 14px 30px rgba(0, 0, 0, 0.8)) drop-shadow(0 0 28px rgba(243, 220, 150, 0.75));
+        transform: scale(1.025);
+      }
+    }
+
+    .crest-halo-pulse {
+      animation: ambientHaloBreath 3.6s ease-in-out infinite;
+    }
+
+    /* Subtle Sway for Arabian Fanoos Lanterns */
+    @keyframes gentleLanternSway {
+      0%, 100% { transform: rotate(-2.5deg); }
+      50% { transform: rotate(2.5deg); }
+    }
+    .lantern-gentle-sway {
+      transform-origin: top center;
+      animation: gentleLanternSway 5.5s ease-in-out infinite;
+    }
+
+    /* Countdown Pill Box */
+    .countdown-arch-box {
+      background: linear-gradient(180deg, rgba(74, 11, 23, 0.85) 0%, rgba(43, 6, 13, 0.98) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.58);
+      box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.55),
+        inset 0 1px 0 rgba(243, 220, 150, 0.3);
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(26px);
+      transition:
+        opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .delay-100 { transition-delay: 110ms; }
+    .delay-200 { transition-delay: 220ms; }
+    .delay-300 { transition-delay: 330ms; }
+  </style>
+</head>
+
+<body class="cover-locked royal-velvet-surface antialiased selection:bg-goldBrushed selection:text-maroonDeep">
+
+  <!-- =======================================================================
+       LOCAL MP3 AUDIO ELEMENT (Uses your "music.mp3" file in the same folder)
+  ======================================================================== -->
+  <audio id="weddingMusic" src="music.mp3" loop preload="auto"></audio>
+
+  <!-- =======================================================================
+       SUBTLE FLOATING GOLD-LEAF SHIMMER PARTICLES CANVAS
+  ======================================================================== -->
+  <canvas id="gold-shimmer-canvas" class="fixed inset-0 pointer-events-none z-40"></canvas>
+
+  <!-- =======================================================================
+       FLOATING GOLD CIRCULAR MUSIC TOGGLE BUTTON (Top-Right)
+  ======================================================================== -->
+  <button
+    id="music-toggle-btn"
+    type="button"
+    aria-label="Toggle Background Music"
+    title="Pause or Play Music"
+    class="hidden fixed top-4 right-4 z-30 w-11 h-11 rounded-full bg-maroonDeep/90 border border-goldBrushed/80 text-goldLuminous shadow-[0_6px_20px_rgba(0,0,0,0.75),0_0_14px_rgba(212,175,55,0.28)] backdrop-blur-md items-center justify-center active:scale-90 transition-all"
+  >
+    <span id="music-toggle-icon" class="text-lg text-goldBrushed leading-none">♪</span>
+  </button>
+
+  <!-- =======================================================================
+       1. INTERACTIVE ROYAL VELVET COVER WITH SIMPLE CIRCULAR 'NS' CREST
+  ======================================================================== -->
+  <div id="royal-cover-overlay" role="dialog" aria-modal="true" aria-label="Royal Wedding Invitation Cover">
+
+    <!-- Left Velvet Cover Door -->
+    <div class="velvet-panel-leaf velvet-leaf-left">
+      <div class="absolute inset-0 opacity-45 royal-velvet-surface"></div>
+      <!-- Fine Double Hairline Gold Border & Curved Arabesque Corner Scrollwork (Zero Stars) -->
+      <svg class="absolute inset-4 w-[calc(100%-1rem)] h-[calc(100%-2rem)] text-goldBrushed/45" viewBox="0 0 200 600" preserveAspectRatio="none" fill="none">
+        <path d="M198 6 H24 C12 6, 6 12, 6 24 V576 C6 588, 12 594, 24 594 H198" stroke="currentColor" stroke-width="1.4" />
+        <path d="M198 14 H30 C20 14, 14 20, 14 30 V570 C14 580, 20 586, 30 586 H198" stroke="currentColor" stroke-width="0.7" />
+        <!-- Top-Left & Bottom-Left Botanical Arabesque Curls -->
+        <path d="M14 56 C32 56, 48 40, 48 14" stroke="currentColor" stroke-width="1.1" />
+        <path d="M14 544 C32 544, 48 560, 48 586" stroke="currentColor" stroke-width="1.1" />
+      </svg>
+    </div>
+
+    <!-- Right Velvet Cover Door -->
+    <div class="velvet-panel-leaf velvet-leaf-right">
+      <div class="absolute inset-0 opacity-45 royal-velvet-surface"></div>
+      <!-- Fine Double Hairline Gold Border & Curved Arabesque Corner Scrollwork (Zero Stars) -->
+      <svg class="absolute inset-4 w-[calc(100%-1rem)] h-[calc(100%-2rem)] text-goldBrushed/45" viewBox="0 0 200 600" preserveAspectRatio="none" fill="none">
+        <path d="M2 6 H176 C188 6, 194 12, 194 24 V576 C194 588, 188 594, 176 594 H2" stroke="currentColor" stroke-width="1.4" />
+        <path d="M2 14 H170 C180 14, 186 20, 186 30 V570 C186 580, 180 586, 170 586 H2" stroke="currentColor" stroke-width="0.7" />
+        <!-- Top-Right & Bottom-Right Botanical Arabesque Curls -->
+        <path d="M186 56 C168 56, 152 40, 152 14" stroke="currentColor" stroke-width="1.1" />
+        <path d="M186 544 C168 544, 152 560, 152 586" stroke="currentColor" stroke-width="1.1" />
+      </svg>
+    </div>
+
+    <!-- Center Simple, Timeless Double-Ringed Circular 'NS' Gold Seal -->
+    <div id="monogram-stage" class="flex flex-col items-center text-center px-6">
+      <p class="font-cinzel uppercase tracking-[0.34em] text-[10px] sm:text-xs text-goldLuminous/90 mb-5">
+        Nikkah Invitation
+      </p>
+
+      <button
+        id="open-invitation-btn"
+        type="button"
+        aria-label="Tap to Open Invitation"
+        class="group relative focus:outline-none cursor-pointer rounded-full p-2 transition-transform duration-300 hover:scale-105 active:scale-95"
+      >
+        <svg class="w-52 h-52 sm:w-60 sm:h-60 crest-halo-pulse" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <!-- Brushed Antique Gold Foil Gradient -->
+            <linearGradient id="brushedGoldFoil" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#AA8222" />
+              <stop offset="30%" stop-color="#D4AF37" />
+              <stop offset="52%" stop-color="#F3DC96" />
+              <stop offset="76%" stop-color="#D4AF37" />
+              <stop offset="100%" stop-color="#AA8222" />
+            </linearGradient>
+
+            <!-- Deep Velvet Burgundy Center -->
+            <radialGradient id="sealVelvetFill" cx="40%" cy="35%" r="68%">
+              <stop offset="0%" stop-color="#611020" />
+              <stop offset="55%" stop-color="#4A0B17" />
+              <stop offset="100%" stop-color="#2B060D" />
+            </radialGradient>
+          </defs>
+
+          <!-- Outer Soft Translucent Halo Ring -->
+          <circle cx="120" cy="120" r="112" stroke="url(#brushedGoldFoil)" stroke-width="0.75" stroke-opacity="0.45" />
+
+          <!-- Primary Outer Gold Ring -->
+          <circle cx="120" cy="120" r="102" fill="url(#sealVelvetFill)" stroke="url(#brushedGoldFoil)" stroke-width="2.4" />
+
+          <!-- Refined Double Inner Hairline Ring -->
+          <circle cx="120" cy="120" r="93" stroke="url(#brushedGoldFoil)" stroke-width="0.95" stroke-opacity="0.85" />
+          <circle cx="120" cy="120" r="88" stroke="url(#brushedGoldFoil)" stroke-width="0.5" stroke-opacity="0.5" />
+
+          <!-- Delicate Botanical Arabesque Scrollwork Accents (Top & Bottom — Zero Stars) -->
+          <path
+            d="M84 52 C98 42, 112 42, 120 48 C128 42, 142 42, 156 52"
+            stroke="url(#brushedGoldFoil)"
+            stroke-width="1.2"
+            stroke-linecap="round"
+          />
+          <path
+            d="M104 44 C112 37, 128 37, 136 44"
+            stroke="url(#brushedGoldFoil)"
+            stroke-width="0.9"
+            stroke-linecap="round"
+          />
+          <circle cx="120" cy="36" r="1.8" fill="#F3DC96" />
+
+          <path
+            d="M84 188 C98 198, 112 198, 120 192 C128 198, 142 198, 156 188"
+            stroke="url(#brushedGoldFoil)"
+            stroke-width="1.2"
+            stroke-linecap="round"
+          />
+          <path
+            d="M104 196 C112 203, 128 203, 136 196"
+            stroke="url(#brushedGoldFoil)"
+            stroke-width="0.9"
+            stroke-linecap="round"
+          />
+          <circle cx="120" cy="204" r="1.8" fill="#F3DC96" />
+
+          <!-- Side Botanical Leaf Flourishes -->
+          <path d="M42 112 C37 117, 37 123, 42 128" stroke="url(#brushedGoldFoil)" stroke-width="1" stroke-linecap="round" />
+          <path d="M198 112 C203 117, 203 123, 198 128" stroke="url(#brushedGoldFoil)" stroke-width="1" stroke-linecap="round" />
+
+          <!-- Elegant Interlocking Serif Calligraphy "NS" -->
+          <text
+            x="105"
+            y="136"
+            text-anchor="middle"
+            fill="url(#brushedGoldFoil)"
+            font-family="'Cinzel', Georgia, serif"
+            font-size="54"
+            font-weight="600"
+          >
+            N
+          </text>
+          <text
+            x="137"
+            y="141"
+            text-anchor="middle"
+            fill="url(#brushedGoldFoil)"
+            font-family="'Cinzel', Georgia, serif"
+            font-size="54"
+            font-weight="600"
+          >
+            S
+          </text>
+        </svg>
+      </button>
+
+      <!-- Subtle Invitation Prompt -->
+      <div class="mt-5 flex flex-col items-center">
+        <span class="font-serif italic text-2xl sm:text-3xl gold-foil-text tracking-wide">
+          Tap to Open Invitation
+        </span>
+        <div class="mt-2.5 flex items-center gap-3">
+          <span class="w-8 h-[0.75px] bg-goldBrushed/60"></span>
+          <span class="font-cinzel text-[10px] sm:text-xs uppercase tracking-[0.28em] text-ivoryChampagne/85">
+            Najla &amp; Shajeer
+          </span>
+          <span class="w-8 h-[0.75px] bg-goldBrushed/60"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       2. ROYAL VELVET & GOLD SCROLL INVITATION CONTENT
+  ======================================================================== -->
+  <main class="relative z-20 max-w-xl mx-auto px-3.5 sm:px-6 py-5 sm:py-9">
+    <!-- Outer Bespoke Gold-Foil Stationery Border Frame -->
+    <div class="relative rounded-[1.75rem] border border-goldBrushed/75 p-1.5 sm:p-2 shadow-[0_24px_60px_rgba(0,0,0,0.85)] bg-maroonDeep/50 backdrop-blur-[2px]">
+      <!-- Inner Fine Hairline Gold Frame -->
+      <div class="relative rounded-[1.4rem] border border-goldLuminous/40 px-4 sm:px-8 pt-2 pb-12 space-y-10 sm:space-y-12 overflow-hidden">
+
+        <!-- 4 Delicate Botanical Arabesque Corner Filigree Ornaments (Zero Stars) -->
+        <svg class="absolute top-2.5 left-2.5 w-12 h-12 sm:w-14 sm:h-14 text-goldBrushed/80 pointer-events-none" viewBox="0 0 60 60" fill="none">
+          <path d="M2 54 V16 C2 8, 8 2, 16 2 H54" stroke="currentColor" stroke-width="1.3" />
+          <path d="M8 44 V20 C8 13, 13 8, 20 8 H44" stroke="currentColor" stroke-width="0.75" />
+          <path d="M8 30 C20 30, 30 20, 30 8" stroke="currentColor" stroke-width="0.9" />
+          <circle cx="13" cy="13" r="2" fill="#F3DC96" />
+        </svg>
+        <svg class="absolute top-2.5 right-2.5 w-12 h-12 sm:w-14 sm:h-14 text-goldBrushed/80 pointer-events-none" viewBox="0 0 60 60" fill="none">
+          <path d="M58 54 V16 C58 8, 52 2, 44 2 H6" stroke="currentColor" stroke-width="1.3" />
+          <path d="M52 44 V20 C52 13, 47 8, 40 8 H16" stroke="currentColor" stroke-width="0.75" />
+          <path d="M52 30 C40 30, 30 20, 30 8" stroke="currentColor" stroke-width="0.9" />
+          <circle cx="47" cy="13" r="2" fill="#F3DC96" />
+        </svg>
+        <svg class="absolute bottom-2.5 left-2.5 w-12 h-12 sm:w-14 sm:h-14 text-goldBrushed/80 pointer-events-none" viewBox="0 0 60 60" fill="none">
+          <path d="M2 6 V44 C2 52, 8 58, 16 58 H54" stroke="currentColor" stroke-width="1.3" />
+          <path d="M8 16 V40 C8 47, 13 52, 20 52 H44" stroke="currentColor" stroke-width="0.75" />
+          <path d="M8 30 C20 30, 30 40, 30 52" stroke="currentColor" stroke-width="0.9" />
+          <circle cx="13" cy="47" r="2" fill="#F3DC96" />
+        </svg>
+        <svg class="absolute bottom-2.5 right-2.5 w-12 h-12 sm:w-14 sm:h-14 text-goldBrushed/80 pointer-events-none" viewBox="0 0 60 60" fill="none">
+          <path d="M58 6 V44 C58 52, 52 58, 44 58 H6" stroke="currentColor" stroke-width="1.3" />
+          <path d="M52 16 V40 C52 47, 47 52, 40 52 H16" stroke="currentColor" stroke-width="0.75" />
+          <path d="M52 30 C40 30, 30 40, 30 52" stroke="currentColor" stroke-width="0.9" />
+          <circle cx="47" cy="47" r="2" fill="#F3DC96" />
+        </svg>
+
+        <!-- =================================================================
+             HEADER: HANGING ARABIAN FANOOS LANTERNS & BISMILLAH CALLIGRAPHY
+        ================================================================== -->
+        <header class="relative pt-1 text-center">
+          <!-- Graceful Traditional Arabian Fanoos Lantern Silhouettes -->
+          <div class="flex justify-between items-start px-3 sm:px-7 pointer-events-none -mb-5">
+            <div class="lantern-gentle-sway">
+              <svg class="w-9 h-20 sm:w-11 sm:h-24" viewBox="0 0 50 120" fill="none">
+                <line x1="25" y1="0" x2="25" y2="22" stroke="#D4AF37" stroke-width="1.1" />
+                <circle cx="25" cy="25" r="2.5" stroke="#F3DC96" stroke-width="1" />
+                <path d="M16 36 Q25 25 34 36 L37 42 L13 42 Z" fill="url(#brushedGoldFoil)" />
+                <path d="M13 42 L37 42 L33 82 L17 82 Z" fill="rgba(243, 220, 150, 0.12)" stroke="url(#brushedGoldFoil)" stroke-width="1.2" />
+                <ellipse cx="25" cy="63" rx="4.5" ry="9" fill="#F3DC96" opacity="0.72" />
+                <path d="M17 82 L33 82 L28 91 L22 91 Z" fill="url(#brushedGoldFoil)" />
+                <line x1="25" y1="91" x2="25" y2="104" stroke="#D4AF37" stroke-width="1" />
+                <circle cx="25" cy="106" r="1.8" fill="#F3DC96" />
+              </svg>
+            </div>
+
+            <div class="lantern-gentle-sway" style="animation-delay: 1.4s;">
+              <svg class="w-9 h-20 sm:w-11 sm:h-24" viewBox="0 0 50 120" fill="none">
+                <line x1="25" y1="0" x2="25" y2="18" stroke="#D4AF37" stroke-width="1.1" />
+                <circle cx="25" cy="21" r="2.5" stroke="#F3DC96" stroke-width="1" />
+                <path d="M16 32 Q25 21 34 32 L37 38 L13 38 Z" fill="url(#brushedGoldFoil)" />
+                <path d="M13 38 L37 38 L33 78 L17 78 Z" fill="rgba(243, 220, 150, 0.12)" stroke="url(#brushedGoldFoil)" stroke-width="1.2" />
+                <ellipse cx="25" cy="59" rx="4.5" ry="9" fill="#F3DC96" opacity="0.72" />
+                <path d="M17 78 L33 78 L28 87 L22 87 Z" fill="url(#brushedGoldFoil)" />
+                <line x1="25" y1="87" x2="25" y2="100" stroke="#D4AF37" stroke-width="1" />
+                <circle cx="25" cy="102" r="1.8" fill="#F3DC96" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Ornate Arabic Calligraphy for Bismillah -->
+          <div class="reveal-section px-2">
+            <p
+              lang="ar"
+              dir="rtl"
+              class="font-arabic text-3xl sm:text-5xl gold-foil-text leading-relaxed"
+            >
+              بِسْمِ اللَّهِ الرَّحْمَـٰنِ الرَّحِيمِ
+            </p>
+            <p class="font-serif italic text-base sm:text-lg text-ivoryChampagne/85 mt-1">
+              In the name of Allah, the Most Gracious, the Most Merciful
+            </p>
+            <!-- Delicate Hairline Gold Divider -->
+            <div class="mt-5 flex items-center justify-center gap-3">
+              <span class="h-[0.75px] w-16 bg-gradient-to-r from-transparent to-goldBrushed"></span>
+              <span class="w-1.5 h-1.5 rounded-full bg-goldLuminous"></span>
+              <span class="h-[0.75px] w-16 bg-gradient-to-l from-transparent to-goldBrushed"></span>
+            </div>
+          </div>
+        </header>
+
+        <!-- =================================================================
+             SECTION 1: ROYAL INVITATION INTRO & COUPLE NAMES
+        ================================================================== -->
+        <section class="velvet-stationery-card arabian-arch-frame px-5 pt-12 pb-11 sm:px-10 sm:pt-14 sm:pb-12 text-center">
+          <!-- Scalloped Moorish Arch Gold Filigree Crown -->
+          <div class="reveal-section flex justify-center mb-4">
+            <svg class="w-44 sm:w-56 h-12" viewBox="0 0 220 56" fill="none">
+              <path d="M10 48 C50 48, 76 14, 110 14 C144 14, 170 48, 210 48" stroke="url(#brushedGoldFoil)" stroke-width="1.4" stroke-linecap="round" />
+              <path d="M32 52 C64 52, 84 24, 110 24 C136 24, 156 52, 188 52" stroke="url(#brushedGoldFoil)" stroke-width="0.75" stroke-opacity="0.7" />
+              <circle cx="110" cy="8" r="2.2" fill="#F3DC96" />
+              <circle cx="110" cy="34" r="2.5" fill="#D4AF37" />
+            </svg>
+          </div>
+
+          <p class="reveal-section delay-100 font-serif italic text-lg sm:text-xl text-ivoryChampagne/90 max-w-md mx-auto leading-relaxed mb-8">
+            With the blessings of Almighty Allah and our beloved parents, we joyfully invite you to celebrate the Nikkah of
+          </p>
+
+          <!-- BRIDE -->
+          <div class="reveal-section delay-200 my-2">
+            <h1 class="font-script text-5xl sm:text-6xl gold-foil-text leading-tight py-1">
+              Najla Amal
+            </h1>
+            <p class="font-serif italic text-base sm:text-lg text-ivoryChampagne/80 mt-1">
+              Daughter of
+            </p>
+            <p class="font-serif text-xl sm:text-2xl font-semibold text-goldLuminous mt-0.5">
+              Mr. Navab Khan &amp; Mrs. Afeela Navab
+            </p>
+            <p class="font-cinzel uppercase tracking-[0.22em] text-xs text-goldBrushed mt-1">
+              Ambazhapally House
+            </p>
+          </div>
+
+          <!-- ELEGANT GOLD '&' ORNAMENT -->
+          <div class="reveal-section delay-200 my-7 flex items-center justify-center gap-4">
+            <svg class="w-20 sm:w-28 h-5" viewBox="0 0 110 20" fill="none">
+              <path d="M0 10 H82 C92 10, 96 4, 104 10 C96 16, 92 10, 82 10" stroke="url(#brushedGoldFoil)" stroke-width="1.1" />
+              <circle cx="107" cy="10" r="1.8" fill="#F3DC96" />
+            </svg>
+
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full border border-goldBrushed/80 bg-maroonDeep/90 flex items-center justify-center shadow-[0_0_18px_rgba(212,175,55,0.22)]">
+              <span class="font-cinzel text-xl sm:text-2xl gold-foil-text font-semibold">&amp;</span>
+            </div>
+
+            <svg class="w-20 sm:w-28 h-5" viewBox="0 0 110 20" fill="none">
+              <path d="M110 10 H28 C18 10, 14 4, 6 10 C14 16, 18 10, 28 10" stroke="url(#brushedGoldFoil)" stroke-width="1.1" />
+              <circle cx="3" cy="10" r="1.8" fill="#F3DC96" />
+            </svg>
+          </div>
+
+          <!-- GROOM -->
+          <div class="reveal-section delay-300 my-2">
+            <h1 class="font-script text-5xl sm:text-6xl gold-foil-text leading-tight py-1">
+              Shajeer Mohd
+            </h1>
+            <p class="font-serif italic text-base sm:text-lg text-ivoryChampagne/80 mt-1">
+              Son of
+            </p>
+            <p class="font-serif text-xl sm:text-2xl font-semibold text-goldLuminous mt-0.5">
+              Mr. Alavi K &amp; Mrs. Sakkeena
+            </p>
+            <p class="font-cinzel uppercase tracking-[0.22em] text-xs text-goldBrushed mt-1">
+              Karalamkunnath House
+            </p>
+          </div>
+        </section>
+
+        <!-- =================================================================
+             SECTION 2: LIVE COUNTDOWN TIMER IN POINTED MOORISH ARCH
+        ================================================================== -->
+        <section class="velvet-stationery-card arabian-arch-frame px-4 pt-12 pb-10 sm:px-8 sm:pt-14 sm:pb-11 text-center">
+          <p class="reveal-section font-cinzel uppercase tracking-[0.3em] text-[10px] sm:text-xs text-goldBrushed mb-2">
+            Counting The Blessed Moments
+          </p>
+          <h2 class="reveal-section delay-100 font-cinzel text-2xl sm:text-3xl gold-foil-text font-semibold mb-7">
+            The Royal Countdown
+          </h2>
+
+          <div class="reveal-section delay-200 grid grid-cols-4 gap-2 sm:gap-3.5 max-w-md mx-auto">
+            <!-- Days -->
+            <div class="countdown-arch-box rounded-t-full rounded-b-xl py-4 px-1 sm:py-6">
+              <span id="cd-days" class="block font-cinzel text-2xl sm:text-3xl font-bold gold-foil-text">00</span>
+              <span class="block font-cinzel uppercase tracking-[0.14em] text-[9px] sm:text-[10px] text-ivoryChampagne/80 mt-1.5">Days</span>
+            </div>
+            <!-- Hours -->
+            <div class="countdown-arch-box rounded-t-full rounded-b-xl py-4 px-1 sm:py-6">
+              <span id="cd-hours" class="block font-cinzel text-2xl sm:text-3xl font-bold gold-foil-text">00</span>
+              <span class="block font-cinzel uppercase tracking-[0.14em] text-[9px] sm:text-[10px] text-ivoryChampagne/80 mt-1.5">Hours</span>
+            </div>
+            <!-- Minutes -->
+            <div class="countdown-arch-box rounded-t-full rounded-b-xl py-4 px-1 sm:py-6">
+              <span id="cd-minutes" class="block font-cinzel text-2xl sm:text-3xl font-bold gold-foil-text">00</span>
+              <span class="block font-cinzel uppercase tracking-[0.14em] text-[9px] sm:text-[10px] text-ivoryChampagne/80 mt-1.5">Minutes</span>
+            </div>
+            <!-- Seconds -->
+            <div class="countdown-arch-box rounded-t-full rounded-b-xl py-4 px-1 sm:py-6">
+              <span id="cd-seconds" class="block font-cinzel text-2xl sm:text-3xl font-bold gold-foil-text">00</span>
+              <span class="block font-cinzel uppercase tracking-[0.14em] text-[9px] sm:text-[10px] text-ivoryChampagne/80 mt-1.5">Seconds</span>
+            </div>
+          </div>
+
+          <p id="cd-done-msg" class="hidden mt-5 font-serif italic text-lg text-goldLuminous">
+            Alhamdulillah! The blessed hour of Nikkah has arrived.
+          </p>
+        </section>
+
+        <!-- =================================================================
+             SECTION 3: WEDDING & NIKKAH DETAILS CARD (No Map, No RSVP)
+        ================================================================== -->
+        <section class="velvet-stationery-card rounded-2xl px-5 py-10 sm:px-9 sm:py-12 text-center">
+          <p class="reveal-section font-cinzel uppercase tracking-[0.3em] text-[10px] sm:text-xs text-goldBrushed mb-2">
+            Sacred Covenant
+          </p>
+          <h2 class="reveal-section delay-100 font-cinzel text-2xl sm:text-3xl gold-foil-text font-semibold mb-7">
+            Nikkah Ceremony
+          </h2>
+
+          <!-- Date & Time Box -->
+          <div class="reveal-section delay-100 max-w-md mx-auto rounded-xl border border-goldBrushed/45 bg-maroonDeep/80 p-5 sm:p-6 mb-5">
+            <p class="font-cinzel uppercase tracking-[0.24em] text-[10px] text-goldBrushed mb-1.5">
+              Date &amp; Time
+            </p>
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-goldLuminous">
+              Wednesday, April 28, 2027
+            </p>
+            <div class="flex items-center justify-center gap-3 my-3">
+              <span class="h-[0.75px] w-10 bg-goldBrushed/50"></span>
+              <span class="font-cinzel uppercase tracking-[0.2em] text-xs sm:text-sm gold-foil-text font-semibold">
+                Nikkah Time: 11:00 AM
+              </span>
+              <span class="h-[0.75px] w-10 bg-goldBrushed/50"></span>
+            </div>
+            <p class="font-serif italic text-base text-ivoryChampagne/80">
+              Insha&rsquo;Allah
+            </p>
+          </div>
+
+          <!-- Venue Box -->
+          <div class="reveal-section delay-200 max-w-md mx-auto rounded-xl border border-goldBrushed/45 bg-maroonDeep/80 p-5 sm:p-6">
+            <p class="font-cinzel uppercase tracking-[0.24em] text-[10px] text-goldBrushed mb-1.5">
+              Venue
+            </p>
+            <h3 class="font-cinzel text-xl sm:text-2xl gold-foil-text font-semibold mb-1.5">
+              Qatar Auditorium
+            </h3>
+            <p class="font-serif text-lg sm:text-xl text-ivoryChampagne/90 leading-relaxed">
+              Karathur, Thirunavaya<br />
+              Tirur &ndash; Kuttippuram Rd
+            </p>
+          </div>
+        </section>
+
+        <!-- =================================================================
+             SECTION 4: CLOSING ISLAMIC WEDDING DUA & FAMILY REGARDS
+        ================================================================== -->
+        <footer class="text-center pt-1 pb-3 px-2 reveal-section">
+          <p lang="ar" dir="rtl" class="font-arabic text-2xl sm:text-3xl gold-foil-text mb-2 leading-relaxed">
+            بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+          </p>
+          <p class="font-serif italic text-base sm:text-lg text-ivoryChampagne/90 max-w-md mx-auto mb-1.5">
+            &ldquo;Barakallahu lakuma wa baraka &lsquo;alaykuma wa jama&lsquo;a baynakuma fi khayr&rdquo;
+          </p>
+          <p class="font-serif text-sm sm:text-base text-goldLuminous/80 max-w-md mx-auto mb-7">
+            May Allah bless you both, shower His blessings upon you, and unite you together in goodness.
+          </p>
+
+          <!-- Matching Simple Double-Ringed Circular NS Monogram -->
+          <div class="inline-flex items-center justify-center w-14 h-14 rounded-full border border-goldBrushed bg-maroonImperial shadow-[0_0_20px_rgba(212,175,55,0.22)] mb-4">
+            <span class="font-cinzel text-lg font-semibold gold-foil-text tracking-wider">NS</span>
+          </div>
+
+          <p class="font-cinzel uppercase tracking-[0.24em] text-[11px] sm:text-xs text-goldLuminous mb-1">
+            With Warm Regards From
+          </p>
+          <p class="font-serif text-lg sm:text-xl text-ivoryChampagne font-medium">
+            Ambazhapally &amp; Karalamkunnath Families
+          </p>
+          <p class="font-serif italic text-base text-goldBrushed mt-2">
+            We look forward to celebrating this blessed occasion with your gracious presence and prayers.
+          </p>
+        </footer>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- =======================================================================
+       JAVASCRIPT: VELVET CURTAIN OPENING, LOCAL MUSIC.MP3 FADE-IN,
+       GOLD-LEAF SHIMMER PARTICLES, LIVE COUNTDOWN & SCROLL REVEAL
+  ======================================================================== -->
+  <script>
+    (function () {
+      /* ---------------------------------------------------------------------
+         1. SUBTLE FLOATING GOLD-LEAF SHIMMER PARTICLES
+      ---------------------------------------------------------------------- */
+      const canvas = document.getElementById("gold-shimmer-canvas");
+      const ctx = canvas ? canvas.getContext("2d") : null;
+      let width = (canvas.width = window.innerWidth);
+      let height = (canvas.height = window.innerHeight);
+
+      window.addEventListener("resize", () => {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+      });
+
+      const particles = [];
+      const particleCount = width < 640 ? 24 : 40;
+      for (let i = 0; i < particleCount; i++) {
+        particles.push({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          r: 0.8 + Math.random() * 1.9,
+          vy: -0.15 - Math.random() * 0.3,
+          vx: (Math.random() - 0.5) * 0.22,
+          alpha: 0.3 + Math.random() * 0.55,
+          phase: Math.random() * Math.PI * 2,
+          speed: 0.015 + Math.random() * 0.02
+        });
+      }
+
+      function renderGoldShimmer() {
+        if (!ctx) return;
+        ctx.clearRect(0, 0, width, height);
+
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.phase += p.speed;
+
+          const currentAlpha = p.alpha * (0.5 + 0.5 * Math.sin(p.phase));
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(243, 220, 150, ${currentAlpha.toFixed(3)})`;
+          ctx.fill();
+
+          if (p.y < -10) {
+            p.y = height + 10;
+            p.x = Math.random() * width;
+          }
+          if (p.x < -10) p.x = width + 10;
+          if (p.x > width + 10) p.x = -10;
+        }
+
+        requestAnimationFrame(renderGoldShimmer);
+      }
+      renderGoldShimmer();
+
+      /* ---------------------------------------------------------------------
+         2. LOCAL MP3 AUDIO PLAYER ("music.mp3") WITH SMOOTH FADE-IN
+      ---------------------------------------------------------------------- */
+      const weddingMusic = document.getElementById("weddingMusic");
+      const musicToggleBtn = document.getElementById("music-toggle-btn");
+      const musicToggleIcon = document.getElementById("music-toggle-icon");
+      let isPlaying = false;
+      let fadeInterval = null;
+
+      function fadeInAudio(audioEl) {
+        if (!audioEl) return;
+        if (fadeInterval) clearInterval(fadeInterval);
+        audioEl.volume = 0;
+        let currentVol = 0;
+        fadeInterval = setInterval(() => {
+          if (currentVol < 0.9 && !audioEl.paused) {
+            currentVol = Math.min(0.95, currentVol + 0.05);
+            audioEl.volume = currentVol;
+          } else {
+            clearInterval(fadeInterval);
+          }
+        }, 110);
+      }
+
+      function updateMusicToggleUI() {
+        if (!musicToggleIcon || !musicToggleBtn) return;
+        if (isPlaying) {
+          musicToggleIcon.textContent = "♪";
+          musicToggleBtn.classList.remove("opacity-60");
+        } else {
+          musicToggleIcon.textContent = "✕";
+          musicToggleBtn.classList.add("opacity-60");
+        }
+      }
+
+      function startUserMp3() {
+        if (!weddingMusic) return;
+        try {
+          const playAttempt = weddingMusic.play();
+          if (playAttempt !== undefined) {
+            playAttempt
+              .then(() => {
+                isPlaying = true;
+                fadeInAudio(weddingMusic);
+                updateMusicToggleUI();
+              })
+              .catch(() => {
+                // Silent graceful handling if music.mp3 is not yet placed in folder
+                isPlaying = false;
+                updateMusicToggleUI();
+              });
+          }
+        } catch (err) {
+          isPlaying = false;
+        }
+      }
+
+      if (musicToggleBtn) {
+        musicToggleBtn.addEventListener("click", () => {
+          if (!weddingMusic) return;
+          if (isPlaying) {
+            weddingMusic.pause();
+            isPlaying = false;
+            updateMusicToggleUI();
+          } else {
+            weddingMusic
+              .play()
+              .then(() => {
+                isPlaying = true;
+                if (weddingMusic.volume < 0.2) fadeInAudio(weddingMusic);
+                updateMusicToggleUI();
+              })
+              .catch(() => {
+                isPlaying = false;
+                updateMusicToggleUI();
+              });
+          }
+        });
+      }
+
+      /* ---------------------------------------------------------------------
+         3. INTERACTIVE ROYAL VELVET COVER OPENING
+      ---------------------------------------------------------------------- */
+      const coverOverlay = document.getElementById("royal-cover-overlay");
+      const openBtn = document.getElementById("open-invitation-btn");
+      let hasOpened = false;
+
+      function openRoyalInvitation() {
+        if (hasOpened) return;
+        hasOpened = true;
+
+        // Start playing user's local music.mp3 with smooth fade-in
+        startUserMp3();
+
+        // Part the velvet maroon cover leaves smoothly
+        coverOverlay.classList.add("cover-opened");
+        document.body.classList.remove("cover-locked");
+
+        // Reveal top-right floating gold music button
+        if (musicToggleBtn) {
+          musicToggleBtn.classList.remove("hidden");
+          musicToggleBtn.classList.add("inline-flex");
+        }
+
+        // Trigger scroll-reveal observer
+        setTimeout(initScrollReveal, 650);
+      }
+
+      if (openBtn) {
+        openBtn.addEventListener("click", openRoyalInvitation);
+      }
+      if (coverOverlay) {
+        coverOverlay.addEventListener("click", (e) => {
+          if (e.target === coverOverlay || e.target.closest("#monogram-stage")) {
+            openRoyalInvitation();
+          }
+        });
+      }
+
+      /* ---------------------------------------------------------------------
+         4. LIVE COUNTDOWN TO WEDNESDAY, APRIL 28, 2027 AT 11:00:00 AM (IST)
+      ---------------------------------------------------------------------- */
+      const TARGET_NIKKAH_TIME = new Date("2027-04-28T11:00:00+05:30").getTime();
+
+      const elDays = document.getElementById("cd-days");
+      const elHours = document.getElementById("cd-hours");
+      const elMinutes = document.getElementById("cd-minutes");
+      const elSeconds = document.getElementById("cd-seconds");
+      const elDoneMsg = document.getElementById("cd-done-msg");
+
+      function formatTwoDigits(val) {
+        return val < 10 ? "0" + val : String(val);
+      }
+
+      function tickCountdown() {
+        const diff = TARGET_NIKKAH_TIME - Date.now();
+        if (isNaN(TARGET_NIKKAH_TIME) || diff <= 0) {
+          elDays.textContent = "00";
+          elHours.textContent = "00";
+          elMinutes.textContent = "00";
+          elSeconds.textContent = "00";
+          if (elDoneMsg) elDoneMsg.classList.remove("hidden");
+          return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+        elDays.textContent = formatTwoDigits(days);
+        elHours.textContent = formatTwoDigits(hours);
+        elMinutes.textContent = formatTwoDigits(minutes);
+        elSeconds.textContent = formatTwoDigits(seconds);
+      }
+
+      tickCountdown();
+      setInterval(tickCountdown, 1000);
+
+      /* ---------------------------------------------------------------------
+         5. SCROLL-REVEAL ANIMATIONS
+      ---------------------------------------------------------------------- */
+      const revealTargets = document.querySelectorAll(".reveal-section");
+
+      function initScrollReveal() {
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries, obs) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  obs.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: "0px 0px -20px 0px" }
+          );
+          revealTargets.forEach((item) => observer.observe(item));
+        } else {
+          revealTargets.forEach((item) => item.classList.add("is-visible"));
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
